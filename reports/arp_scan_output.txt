@@ -1,0 +1,9 @@
+Interface: wlan0, type: EN10MB, MAC: 10:63:c8:3f:6e:5f, IPv4: 192.168.0.200
+Starting arp-scan 1.10.0 with 256 hosts (https://github.com/royhills/arp-scan)
+192.168.0.1	e8:49:43:0e:72:77	YUGE Information technology Co. Ltd
+192.168.0.199	ee:12:5f:67:23:a2	(Unknown: locally administered)
+192.168.0.200	10:63:c8:3f:6e:5f	Liteon Technology Corporation
+192.168.0.199	ee:12:5f:67:23:a2	(Unknown: locally administered) (DUP: 2)
+
+4 packets received by filter, 0 packets dropped by kernel
+Ending arp-scan 1.10.0: 256 hosts scanned in 2.165 seconds (118.24 hosts/sec). 3 responded

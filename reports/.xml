@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///usr/share/nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.95 scan initiated Thu Oct 16 11:07:26 2025 as: /usr/lib/nmap/nmap -Pn -p- -A -T4 -oA  192.168.0.1 -->
+<nmaprun scanner="nmap" args="/usr/lib/nmap/nmap -Pn -p- -A -T4 -oA  192.168.0.1" start="1760605646" startstr="Thu Oct 16 11:07:26 2025" version="7.95" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="65535" services="1-65535"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="arp-response" reason_ttl="0"/>
+<address addr="192.168.0.1" addrtype="ipv4"/>
+<address addr="E8:49:43:0E:72:77" addrtype="mac" vendor="Yuge Information technology"/>
+<hostnames>
+</hostnames>
+</hosthint>

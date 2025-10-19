@@ -1,0 +1,1 @@
+# Nmap 7.95 scan initiated Thu Oct 16 11:07:26 2025 as: /usr/lib/nmap/nmap -Pn -p- -A -T4 -oA  192.168.0.1

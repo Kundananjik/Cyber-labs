@@ -1,0 +1,507 @@
+[H[2J[3J Currently scanning: Starting.   |   Screen View: Unique Hosts                 
+                                                                               
+ 0 Captured ARP Req/Rep packets, from 0 hosts.   Total size: 0                 
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ Currently scanning: Starting.   |   Screen View: Unique Hosts                 
+                                                                               
+ 0 Captured ARP Req/Rep packets, from 0 hosts.   Total size: 0                 
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ Currently scanning: 192.168.0/24   |   Screen View: Unique Hosts              
+                                                                               
+ 1 Captured ARP Req/Rep packets, from 1 hosts.   Total size: 42                
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      1      42  YUGE Information technology 
+ Currently scanning: 192.168.0/24   |   Screen View: Unique Hosts              
+                                                                               
+ 2 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 84                
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      1      42  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: 192.168.0/24   |   Screen View: Unique Hosts              
+                                                                               
+ 2 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 84                
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      1      42  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 2 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 84                
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      1      42  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 2 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 84                
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      1      42  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 2 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 84                
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      1      42  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 2 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 84                
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      1      42  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 2 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 84                
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      1      42  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 2 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 84                
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      1      42  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 3 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 126               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      2      84  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 3 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 126               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      2      84  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 3 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 126               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      2      84  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 3 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 126               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      2      84  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 3 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 126               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      2      84  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 3 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 126               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      2      84  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 3 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 126               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      2      84  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 3 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 126               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      2      84  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 3 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 126               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      2      84  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 3 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 126               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      2      84  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 3 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 126               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      2      84  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 4 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 168               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      3     126  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 4 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 168               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      3     126  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 4 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 168               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      3     126  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 4 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 168               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      3     126  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 4 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 168               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      3     126  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 4 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 168               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      3     126  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 4 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 168               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      3     126  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 4 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 168               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      3     126  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 4 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 168               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      3     126  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 5 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 210               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      4     168  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 5 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 210               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      4     168  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 5 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 210               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      4     168  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 5 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 210               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      4     168  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 5 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 210               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      4     168  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 5 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 210               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      4     168  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 5 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 210               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      4     168  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 5 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 210               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      4     168  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 5 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 210               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      4     168  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 5 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 210               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      4     168  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 6 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 252               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      5     210  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 6 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 252               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      5     210  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 6 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 252               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      5     210  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 6 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 252               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      5     210  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 6 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 252               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      5     210  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 6 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 252               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      5     210  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 6 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 252               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      5     210  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 6 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 252               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      5     210  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 6 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 252               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      5     210  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 6 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 252               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      5     210  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 6 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 252               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      5     210  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 7 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 294               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      6     252  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 7 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 294               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      6     252  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 7 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 294               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      6     252  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 7 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 294               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      6     252  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 7 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 294               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      6     252  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 7 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 294               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      6     252  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 7 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 294               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      6     252  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 7 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 294               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      6     252  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 7 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 294               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      6     252  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 8 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 336               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      7     294  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 8 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 336               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      7     294  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
+ Currently scanning: Finished!   |   Screen View: Unique Hosts                 
+                                                                               
+ 8 Captured ARP Req/Rep packets, from 2 hosts.   Total size: 336               
+ _____________________________________________________________________________
+   IP            At MAC Address     Count     Len  MAC Vendor / Hostname      
+ -----------------------------------------------------------------------------
+ 192.168.0.1     e8:49:43:0e:72:77      7     294  YUGE Information technology 
+ 192.168.0.199   ee:12:5f:67:23:a2      1      42  Unknown vendor              
